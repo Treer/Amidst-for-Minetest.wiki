@@ -1,7 +1,7 @@
-You will need to have Java 8 or later installed to run Amidstest
+You will need to have Java 8 or later installed to run Amidstest, if you don't already have it, it can be [downloaded here](https://java.com/en/download/manual.jsp)
 
 ## Windows
-Save the [.exe](https://github.com/Treer/amidstest/releases) file somewhere, and launch that directly
+Save the [.exe](https://github.com/Treer/amidstest/releases) file somewhere, and launch that directly.
 
 ## Linux
 Save the [.jar](https://github.com/Treer/amidstest/releases) file somewhere.
