@@ -1,4 +1,4 @@
-If you've gone to the effort of creating a new .mt file for a mod or server, consider adding it here so others can use.
+If you've gone to the effort of creating a new .mt file for a Minetest mod or server, consider adding it here for others to use.
 
 ## Biome profiles for Mods
 
