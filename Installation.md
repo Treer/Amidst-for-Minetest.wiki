@@ -1,10 +1,10 @@
 You will need to have Java 8 or later installed to run Amidstest
 
 ## Windows
-Save the .exe file somewhere, and launch that directly
+Save the [.exe](https://github.com/Treer/amidstest/releases) file somewhere, and launch that directly
 
 ## Linux
-Save the .jar file somewhere.
+Save the [.jar](https://github.com/Treer/amidstest/releases) file somewhere.
 
 If the UI doesn't automatically know how to launch .jar files, you can use the command
 ````
@@ -21,6 +21,6 @@ However search engines will bring up plenty of other pages describing the best w
 
 ## OSX
 
-Save the .jar file somewhere.
+Save the [.jar](https://github.com/Treer/amidstest/releases) file somewhere.
 
 *<OSX users, please edit this page and add anything noteworthy you had to do to run Amidstest>*
