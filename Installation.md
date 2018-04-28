@@ -11,7 +11,7 @@ If the UI doesn't automatically know how to launch .jar files, you can use the c
 java -jar amidstest-*.jar
 ````
 
-If you get a version error when you attempt to run it, such as *"Exception in thread "main" java.lang.UnsupportedClassVersionError: amidst/Amidst : Unsupported major.minor version 52.0"*, then you need to update Java.  Java JRE 8 may even be newer than the version available in your distro's package manager, I installed it [this way](https://superuser.com/a/1249304/384788):
+If you get a version error when attempting to run it, such as *"Exception in thread "main" java.lang.UnsupportedClassVersionError: amidst/Amidst : Unsupported major.minor version 52.0"*, then you need to update Java.  Java JRE 8 may even be newer than the version available in your distro's package manager, I installed it [this way](https://superuser.com/a/1249304/384788):
 ````
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt update
