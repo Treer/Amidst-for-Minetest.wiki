@@ -20,4 +20,7 @@ sudo apt install oracle-java8-installer
 However search engines will bring up plenty of other pages describing the best way to obtain it for your distro.
 
 ## OSX
+
+Save the .jar file somewhere.
+
 *<OSX users, please edit this page and add anything noteworthy you had to do to run Amidstest>*
