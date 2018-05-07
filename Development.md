@@ -19,6 +19,14 @@ map_meta.txt is just sitting there begging for Amidstest to utilize it.
 
 This is an important feature, but selecting game profiles are past of the complex original Amidst code, so extending that will be harder than just jumping in and starting hacking.
 
+Some relevent stubs:
+
+    amidstest/src/main/java/amidst/minetest/file/directory/MinetestDirectory.java
+    amidstest/src/main/java/amidst/minetest/file/MinetestInstallation.java
+    amidstest/src/main/java/amidst/minetest/MinetestLauncherProfile.java
+
+
+
 ## Adding features to Voronoi diagram
 The Voronoi window should really be turned into an editor, with node dragging, color selection, and export functionality. I don't have time tho.
 
