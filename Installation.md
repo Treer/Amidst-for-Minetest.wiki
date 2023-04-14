@@ -4,7 +4,7 @@ You will need to have Java 8 or later installed to run Amidstest. If you don't a
 Save the [.exe](https://github.com/Treer/amidstest/releases) file somewhere, and launch that directly.
 
 ## Linux
-Save the [.jar](https://github.com/Treer/amidstest/releases) file somewhere.
+Save the [.jar](https://github.com/Treer/amidstest/releases) file somewhere (and make it executable).
 
 If the UI doesn't automatically know how to launch .jar files, you can use the command
 ````
