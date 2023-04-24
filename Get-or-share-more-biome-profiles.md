@@ -39,7 +39,19 @@ If you've gone to the effort of creating a new .mt file for a Minetest mod or se
 ] }
 ````
 
-
+## Part of the heavylifting can be done by MT itself
+````
+function my_register_biome(x)
+        core.log("action", "AMIDST BIOME: ".."{ \"name\": \""..x["name"]
+                                           .."\", \"color\": { \"r\":0, \"g\":0, \"b\":0 }"
+                                           ..", \"y_min\": "..x["y_min"]
+                                           ..", \"y_max\": "..x["y_max"]
+                                           ..", \"heat_point\": "..x["heat_point"]
+                                           ..", \"humidity_point\": "..x["humidity_point"].." },")
+        minetest.register_biome(x)
+end
+````
+you can use the above routine instead of minetest.register_biome, this way you can just grep your logs
 
 ## Biome profiles for Servers with customized biomes
 
